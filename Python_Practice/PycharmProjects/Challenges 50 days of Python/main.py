@@ -12,6 +12,11 @@ def divide_or_square(num):
         return num % 5
 print(divide_or_square(7))'''
 #Extra Challenge: Longest Value
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 '''def  longest_value(dict):
     if not dict:
         return None
